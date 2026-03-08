@@ -1,0 +1,43 @@
+name: englabor_app
+description: App Flutter EngLabor
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_modular: ^5.0.3
+  mobx: ^2.0.7
+  flutter_mobx: ^2.0.6
+  connectivity_plus: ^4.0.0
+  http: 1.6.0
+  google_fonts: ^6.0.0
+  mask_text_input_formatter: ^2.9.0
+  excel: ^4.0.6
+  path_provider: ^2.1.5
+  share_plus: ^11.0.0
+  file_picker: ^10.2.0
+  intl: ^0.20.2
+  image_picker: ^1.1.2
+  flutter_datetime_picker: ^1.5.1
+  datetime_picker_formfield_new: ^2.1.0
+  signature: ^5.5.0
+  shared_preferences: ^2.5.3
+  drift: ^2.28.2
+  drift_sqflite: ^2.0.1
+  dio: ^5.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.0
+  drift_dev: ^2.28.0
+  mobx_codegen: any  
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/higiene.jpeg
+    - assets/images/logo.png
